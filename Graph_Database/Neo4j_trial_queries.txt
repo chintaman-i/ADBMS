@@ -1,0 +1,146 @@
+MATCH (p:Person {name: 'John'})
+DETACH DELETE p;
+
+CREATE
+    (p1:Person {name: 'John'}),
+    (p2:Person {name: 'Mary'}),
+    (p3:Person {name: 'Peter'});
+
+MATCH (n:Movie) RETURN n LIMIT 25;
+
+CREATE (m:Movie {
+    title: 'The Matrix',
+    released: 1999,
+    tagline: 'Welcome to the Real World',
+    rating: 4.5
+});
+
+MATCH (n) RETURN n LIMIT 25;
+
+CREATE (p:Person:Actor);
+
+MATCH (p:Person) RETURN p;
+
+CREATE (m:Movie)
+CREATE (b:Book);
+
+CREATE (p);
+
+CREATE (n:Person {name: sam});
+
+CREATE (n:Person {name: $sam});
+
+MATCH (n) RETURN n LIMIT 25;
+
+MATCH(n) DETACH DELETE n;
+
+MATCH(n) DELETE n;
+
+MATCH p=()-[]->() RETURN p LIMIT 25;
+
+MATCH
+    (a:Person {name: 'John'}),
+    (b:Person {name: 'Mary'})
+CREATE (a)-[r:FRIENDS_WITH]->(b)
+// With reference variable r - you CAN set relationship properties
+SET r.since = 2020, r.department = 'Engineering'
+RETURN r;
+
+MATCH p=()-[]->() RETURN p LIMIT 25;
+
+MATCH p=()-[:WORKS_WITH]->() RETURN p LIMIT 25;
+
+MATCH p=()-[:KNOWS]->() RETURN p LIMIT 25;
+
+MATCH
+    (a:Person {name: 'John'}),
+    (b:Person {name: 'Mary'})
+CREATE (a)-[:WORKS_WITH]->(b);
+
+MATCH p=()-[]->() RETURN p LIMIT 25;
+
+MATCH p=()-[:KNOWS]->() RETURN p LIMIT 25;
+
+MATCH p=()-[:KNOWS]->() RETURN p LIMIT 25;
+
+MATCH (n:Person) RETURN n LIMIT 25;
+
+CREATE (john:Person {name: 'John'})-[:KNOWS]->(mary:Person {name: 'Mary'});
+
+MATCH (n) RETURN n LIMIT 25;
+
+MATCH (n) RETURN n LIMIT 25;
+
+MATCH (n) RETURN n LIMIT 25;
+
+MATCH(n) DELETE n;
+
+MATCH (n:Person) RETURN n LIMIT 25;
+
+MATCH (p:Person {name: 'John'})
+DELETE p;
+
+MATCH (n:Person) RETURN n LIMIT 25;
+
+MATCH (n:Actor) RETURN n LIMIT 25;
+
+MATCH (n:Movie) RETURN n LIMIT 25;
+
+CREATE (m:Movie {
+    title: 'The Matrix',
+    released: 1999,
+    tagline: 'Welcome to the Real World',
+    rating: 4.5
+});
+
+CREATE (m:Movie {
+    title: 'The Matrix',
+    released: 1999,
+    tagline: 'Welcome to the Real World',
+    rating: 4.5
+};
+
+MATCH (n:Person) RETURN n LIMIT 25;
+
+CREATE (p:Person {name: 'John'});
+
+MATCH(p:Actor) RETURN p;
+
+MATCH (n:Person) RETURN n LIMIT 25;
+
+MATCH (n:Person) RETURN n LIMIT 25;
+
+CREATE (p:Person:Actor:Director);
+
+MATCH (n) RETURN n LIMIT 25;
+
+MATCH (n:Book) RETURN n LIMIT 25;
+
+MATCH (n:Movie) RETURN n LIMIT 25;
+
+MATCH (n:Book) RETURN n LIMIT 25;
+
+MATCH (n) RETURN n LIMIT 25;
+
+MATCH(p:Person) RETURN p;
+
+MATCH (n) RETURN n LIMIT 25;
+
+CREATE (m:Movie)
+CREATE (b:Book);
+
+MATCH (n) RETURN n LIMIT 25;
+
+MATCH (n:Person) RETURN n LIMIT 25;
+
+CREATE (p:Person);
+
+MATCH (n) RETURN n LIMIT 25;
+
+MATCH (n) RETURN n LIMIT 25;
+
+CREATE(A);
+
+MATCH (n) RETURN n LIMIT 25;
+
+CREATE();
