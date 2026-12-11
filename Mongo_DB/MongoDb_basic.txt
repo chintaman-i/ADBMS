@@ -1,0 +1,8 @@
+mongosh
+show dbs
+
+
+use company
+db.createCollection('Employees')
+db.Department.insertOne({Did:101,Dname:'MCA'})
+
